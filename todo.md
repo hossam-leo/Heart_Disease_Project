@@ -1,0 +1,33 @@
+- [ ] Phase 1: Data Preprocessing & Cleaning
+  - [x] Download UCI Heart Disease dataset
+  - [x] Create project folders
+  - [x] Implement preprocessing script
+  - [x] Generate cleaned_heart_disease.csv
+- [x] Phase 2: Dimensionality Reduction - PCA
+  - [x] Implement PCA analysis script
+  - [x] Generate explained variance plot and PCA-transformed dataset
+- [x] Phase 3: Feature Selection
+  - [x] RandomForest feature importance
+  - [x] RFE selection
+  - [x] Chi-Square test
+  - [x] Save selected features and plots
+- [x] Phase 4: Supervised Learning - Classification Models
+  - [x] Train Logistic Regression, Decision Tree, Random Forest, SVM
+  - [x] Compute metrics (Accuracy, Precision, Recall, F1, ROC, AUC)
+  - [x] Save reports and plots
+- [x] Phase 5: Unsupervised Learning - Clustering
+  - [x] K-Means + elbow method
+  - [x] Hierarchical clustering + dendrogram
+  - [x] Compare clusters with labels
+- [x] Phase 6: Hyperparameter Tuning
+  - [x] GridSearchCV and RandomizedSearchCV for best model(s)
+  - [x] Save best params and performance
+- [x] Phase 7: Model Export
+  - [x] Save final model and pipeline as models/final_model.pkl
+- [ ] Phase 8: GitHub Repository Prep (no push yet)
+  - [ ] Write README.md, requirements.txt, .gitignore
+  - [ ] Organize notebooks/scripts and results
+- [ ] Phase 9: Deliver results to user
+  - [ ] Package and attach key outputs
+
+

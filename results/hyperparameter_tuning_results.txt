@@ -1,0 +1,10 @@
+Best Model (from GridSearchCV):
+  Parameters: {'C': 0.1, 'gamma': 0.001, 'kernel': 'rbf'}
+  ROC AUC Score: 0.9013
+
+Best Model Performance on Test Set:
+  Accuracy: 0.5333
+  Precision: 0.0000
+  Recall: 0.0000
+  F1-Score: 0.0000
+  ROC AUC: 0.9308
